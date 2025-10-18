@@ -1,0 +1,23 @@
+# Executables (Çalıştırılabilir Dosyalar - Programı çalıştıran ikili dosyalar)
+v1/rotate_v1
+v2/rotate_v2
+v3/rotate_v3
+v4/rotate_01
+v4/rotate_02
+v4/rotate_03
+v4/rotate_ofast
+v4/rotate_v4
+
+# Output Files and Logs (Test ve Profilleme Çıktıları)
+v*/output/
+*.out
+*.txt
+*.data
+gmon.out
+gprof_v*.txt
+perf.data
+valgrind_log.txt
+
+# Object Files (Derleme Sırasında Oluşan Geçici Dosyalar)
+*.o
+*.a
